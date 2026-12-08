@@ -1,0 +1,6 @@
+{
+  "name": "Fitsy",
+  "description": "Tailored apparel, eyewear, and footwear storefront with real-time landmark virtual try-on and proportion fit analysis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
